@@ -15,6 +15,7 @@ Coleção de scripts administrativos para diagnóstico e manutenção do Windows
 | [`Limpar-Cache.bat`](scripts/limpar-cache/) | Limpa caches conhecidos sem apagar perfis, cookies, senhas ou configurações. | Moderado |
 | [`Edge-Clean.bat`](scripts/edge-clean/) | Remove recomendações do Bing e recursos extras do Edge usando políticas oficiais. | Alto |
 | [`Install-WSL1-Debian.ps1`](scripts/wsl1-debian-undervolt/) | Configura Debian em WSL1 com Hyper-V/VMP desabilitados para evitar conflito com undervolt via ThrottleStop, incluindo backup e reversão do estado anterior. | Crítico |
+| [`Add-SunbirdDefenderExclusions.ps1`](scripts/add-sunbird-defender-exclusions/) | Adiciona exclusões do Microsoft Defender para os arquivos do Sunbird (falso positivo). | Alto |
 
 ## Requisitos gerais
 
